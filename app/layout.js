@@ -18,7 +18,7 @@ export default function RootLayout({ children }) {
         <main>{children}</main>
         <footer className="site-footer">
           <p>BI 221 Principles of Biology: Cells, Oregon State University, Fall 2026.</p>
-          <p>AI use: Claude (Anthropic) was used to help clean the class data, run the statistics, make the figures, find sources, and draft the website text. Our group checked and edited all content.</p>
+          <p>AI use: Claude (Anthropic) was used to help clean class data, statistical method suggestions, and to help fix errors in website posting. Our group checked and edited all content.</p>
         </footer>
       </body>
     </html>

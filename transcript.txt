@@ -24,7 +24,7 @@ Nematodes are roundworms. They are really small organisms usually seen under a m
 Figure 1. A male nematode (Phasmarhabditis zhejiangensis) that scientists collected from a slug in China, seen under a microscope. The scale bar is 150 micrometers, which is about the width of two human hairs. Photo from Zhang and Liu (2020), Figure 2A, CC BY 4.0.
 
 Nematodes that live in slugs
-Slugs can have nematodes more often than you would think. A team in Norway checked 611 wild slugs and found nematodes in about 1 out of every 5. They found five different kinds of nematodes too (Ross et al. 2016). Some slugs get them more than others. Another study done in Norway found that an invasive slug had nematodes more often than the native slugs and snails living near it (Antzée-Hyllseth et al. 2020).
+Slugs can have nematodes more often than you would think. A team in Norway checked 611 wild slugs and found nematodes in about 1 out of every 5. They found five different kinds of nematodes too (Ross et al. 2016). Some slugs get them more than others. Another study done in Norway found that an invasive slug had nematodes more often than the native slugs and snail living near it (Antzée-Hyllseth et al. 2020).
 
 Why do they matter?
 Slugs are a big problem for farms and gardens because they eat plants. One nematode, Phasmarhabditis hermaphrodita, kills slugs. Many people buy it and use it to get rid of them (Speiser et al. 2001; Antzée-Hyllseth et al. 2020).
@@ -92,7 +92,7 @@ When we looked at all the slugs together, heavier slugs had a few more nematodes
 Figure 4. Each dot is one slug (148 total). Blue dots are Pacific banana slugs and orange dots are every other kind. We stretched both axes so the small numbers are easier to see, so each grid line is 10 times the one before it. Dots on the bottom line had zero nematodes.
 
 Banana slugs only
-Then we looked at just the Pacific banana slugs (99 slugs). This time the pattern went away. Small, medium, and large banana slugs all had nematodes about the same amount of the time (61 to 64%), and the big ones didn't have higher counts. You can see it in Figure 4, where the blue dots go from zero to over 2,000 at pretty much every weight.
+Then we looked at just the Pacific banana slugs (99 slugs). This time the pattern went away. Small, medium, and large banana slugs all had nematodes about the same amount of the time (61 to 64%), and the big ones didn't clearly have higher counts. You can see it in Figure 4, where the blue dots go from zero to over 2,000 at pretty much every weight.
 
 Figure 5. Percent of slugs that had at least one nematode. We split the slugs into three groups by weight with the same number in each. The left side is all slugs (148) and the right side is only banana slugs (99).
 
@@ -116,7 +116,7 @@ Figure 6. Percent of slugs with nematodes for each kind of slug we had at least 
 How this fits with other research
 Our results line up with what other scientists have found. In Hawaii, researchers checked 16 kinds of slugs and snails for rat lungworm, which is a nematode. Whether an animal was infected depended on what kind it was and also how big it was, and size mattered differently for different kinds. They also found that once an animal was infected, the bigger ones weren't more packed with worms (Medeiros et al. 2020). We saw something similar. Among the slugs that had nematodes, the bigger ones didn't clearly have more.
 
-A study in Norway also showed that slug type matters. The invasive slug Arion vulgaris had nematodes 49% of the time, which was more than the native slugs and snails. It also had more nematodes than one of the native slugs (Antzée-Hyllseth et al. 2020).
+A study in Norway also showed that slug type matters. The invasive slug Arion vulgaris had nematodes 49% of the time, which was more than the native slugs and snail. It also had more nematodes than one of the native slugs (Antzée-Hyllseth et al. 2020).
 
 Size can still matter sometimes, though. In a lab experiment, a slug-killing nematode hurt small slugs of one kind a lot but barely affected the big ones. For a second kind of slug, size didn't make a difference (Speiser et al. 2001). So whether size matters probably depends on which slug and which nematode you're looking at.
 

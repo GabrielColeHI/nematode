@@ -45,7 +45,7 @@ export default function Conclusion() {
       <p>
         A study in Norway also showed that slug type matters. The invasive slug <em>Arion
         vulgaris</em> had nematodes 49% of the time, which was more than the native slugs and
-        snails. It also had more nematodes than one of the native slugs (Antzée-Hyllseth et al.
+        snail. It also had more nematodes than one of the native slugs (Antzée-Hyllseth et al.
         2020).
       </p>
       <p>

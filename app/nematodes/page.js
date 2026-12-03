@@ -29,7 +29,7 @@ export default function Nematodes() {
         wild slugs and found nematodes in about 1 out of every 5. They found five different kinds
         of nematodes too (Ross et al. 2016). Some slugs get them more than others. Another study
         done in Norway found that an invasive slug had nematodes more often than the native slugs and
-        snails living near it (Antzée-Hyllseth et al. 2020).
+        snail living near it (Antzée-Hyllseth et al. 2020).
       </p>
 
       <h2>Why do they matter?</h2>

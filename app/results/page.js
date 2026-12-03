@@ -34,7 +34,7 @@ export default function Results() {
       <p>
         Then we looked at just the Pacific banana slugs (99 slugs). This time the pattern went
         away. Small, medium, and large banana slugs all had nematodes about the same amount of
-        the time (61 to 64%), and the big ones didn&rsquo;t have higher counts. You can see it in
+        the time (61 to 64%), and the big ones didn&rsquo;t clearly have higher counts. You can see it in
         Figure 4, where the blue dots go from zero to over 2,000 at pretty much every weight.
       </p>
 
